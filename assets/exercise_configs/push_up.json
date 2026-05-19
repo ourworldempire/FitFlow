@@ -1,0 +1,19 @@
+{
+  "id": "push_up",
+  "name": "Push Up",
+  "category": "gym",
+  "difficulty": "beginner",
+  "description": "A classic bodyweight exercise for chest, shoulders, and triceps.",
+  "targetMuscles": ["chest", "triceps", "anterior deltoid", "core"],
+  "targetAngles": {
+    "elbow":   { "min": 85, "max": 95, "ideal": 90 },
+    "shoulder": { "min": 40, "max": 55, "ideal": 45 },
+    "spine":   { "min": 0, "max": 8, "ideal": 0, "maxDeviation": 8 }
+  },
+  "feedbackRules": [
+    { "joint": "elbow",   "condition": "above_max", "message": "Lower your chest closer to the ground", "voice": true },
+    { "joint": "spine",   "condition": "above_deviation", "message": "Keep your body in a straight line", "voice": true },
+    { "joint": "shoulder","condition": "above_max", "message": "Keep elbows at 45 degrees from your torso", "voice": true }
+  ],
+  "repTrigger": { "joint": "elbow", "direction": "up_cross", "threshold": 160 }
+}

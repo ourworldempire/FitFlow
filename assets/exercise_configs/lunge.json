@@ -1,0 +1,18 @@
+{
+  "id": "lunge",
+  "name": "Lunge",
+  "category": "gym",
+  "difficulty": "beginner",
+  "description": "A unilateral lower body exercise for balance, strength, and mobility.",
+  "targetMuscles": ["quadriceps", "glutes", "hamstrings", "hip flexors"],
+  "targetAngles": {
+    "knee":  { "min": 85, "max": 95, "ideal": 90 },
+    "hip":   { "min": 85, "max": 95, "ideal": 90 },
+    "spine": { "min": 0, "max": 8, "ideal": 0, "maxDeviation": 8 }
+  },
+  "feedbackRules": [
+    { "joint": "knee",  "condition": "above_max", "message": "Lower your back knee closer to the floor", "voice": true },
+    { "joint": "spine", "condition": "above_deviation", "message": "Keep your torso upright", "voice": true }
+  ],
+  "repTrigger": { "joint": "knee", "direction": "up_cross", "threshold": 160 }
+}

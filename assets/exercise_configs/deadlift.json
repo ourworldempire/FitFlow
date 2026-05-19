@@ -1,0 +1,18 @@
+{
+  "id": "deadlift",
+  "name": "Deadlift",
+  "category": "gym",
+  "difficulty": "intermediate",
+  "description": "A compound pull movement targeting the entire posterior chain.",
+  "targetMuscles": ["hamstrings", "glutes", "lower back", "traps", "core"],
+  "targetAngles": {
+    "hip":   { "min": 160, "max": 180, "ideal": 175 },
+    "knee":  { "min": 160, "max": 175, "ideal": 170 },
+    "spine": { "min": 0, "max": 8, "ideal": 0, "maxDeviation": 8 }
+  },
+  "feedbackRules": [
+    { "joint": "spine", "condition": "above_deviation", "message": "Neutral spine — don't round your back", "voice": true },
+    { "joint": "hip",   "condition": "below_min", "message": "Drive your hips forward at lockout", "voice": true }
+  ],
+  "repTrigger": { "joint": "hip", "direction": "up_cross", "threshold": 170 }
+}

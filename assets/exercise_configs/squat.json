@@ -1,0 +1,19 @@
+{
+  "id": "squat",
+  "name": "Squat",
+  "category": "gym",
+  "difficulty": "beginner",
+  "description": "A fundamental lower body exercise targeting quads, glutes, and hamstrings.",
+  "targetMuscles": ["quadriceps", "glutes", "hamstrings", "core"],
+  "targetAngles": {
+    "knee": { "min": 85, "max": 95, "ideal": 90 },
+    "hip":  { "min": 80, "max": 100, "ideal": 90 },
+    "spine": { "min": 0, "max": 10, "ideal": 0, "maxDeviation": 10 }
+  },
+  "feedbackRules": [
+    { "joint": "knee",  "condition": "below_min", "message": "Go deeper — lower your hips further", "voice": true },
+    { "joint": "knee",  "condition": "above_max", "message": "Too shallow — bend knees more", "voice": true },
+    { "joint": "spine", "condition": "above_deviation", "message": "Keep your back straight", "voice": true }
+  ],
+  "repTrigger": { "joint": "knee", "direction": "up_cross", "threshold": 160 }
+}

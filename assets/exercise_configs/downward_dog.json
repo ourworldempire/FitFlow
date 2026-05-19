@@ -1,0 +1,19 @@
+{
+  "id": "downward_dog",
+  "name": "Downward Dog",
+  "category": "yoga",
+  "difficulty": "beginner",
+  "description": "An inversion yoga pose that stretches the hamstrings, calves, and spine.",
+  "targetMuscles": ["hamstrings", "calves", "shoulders", "spine"],
+  "targetAngles": {
+    "hip":   { "min": 55, "max": 70, "ideal": 60 },
+    "knee":  { "min": 170, "max": 180, "ideal": 175 },
+    "elbow": { "min": 170, "max": 180, "ideal": 175 }
+  },
+  "feedbackRules": [
+    { "joint": "knee",  "condition": "below_min", "message": "Try to straighten your legs more", "voice": true },
+    { "joint": "elbow", "condition": "below_min", "message": "Keep your arms straight", "voice": true },
+    { "joint": "hip",   "condition": "above_max", "message": "Push your hips higher toward the ceiling", "voice": true }
+  ],
+  "repTrigger": { "joint": "hip", "direction": "up_cross", "threshold": 120 }
+}

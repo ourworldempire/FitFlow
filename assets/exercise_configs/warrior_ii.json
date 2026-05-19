@@ -1,0 +1,20 @@
+{
+  "id": "warrior_ii",
+  "name": "Warrior II",
+  "category": "yoga",
+  "difficulty": "beginner",
+  "description": "A standing yoga pose that builds strength and stability.",
+  "targetMuscles": ["quadriceps", "hip flexors", "shoulders", "core"],
+  "targetAngles": {
+    "knee":     { "min": 85, "max": 95, "ideal": 90 },
+    "shoulder": { "min": 85, "max": 95, "ideal": 90 },
+    "hip":      { "min": 170, "max": 180, "ideal": 175 },
+    "spine":    { "min": 0, "max": 8, "ideal": 0, "maxDeviation": 8 }
+  },
+  "feedbackRules": [
+    { "joint": "knee",     "condition": "above_max", "message": "Bend your front knee to 90 degrees", "voice": true },
+    { "joint": "shoulder", "condition": "below_min", "message": "Raise your arms to shoulder height", "voice": true },
+    { "joint": "spine",    "condition": "above_deviation", "message": "Keep your torso upright", "voice": true }
+  ],
+  "repTrigger": { "joint": "knee", "direction": "up_cross", "threshold": 160 }
+}
